@@ -1,5 +1,11 @@
 # ROPE STEPPING BOT
+
 URL:https://youtu.be/wf1PnkOjXMw
+
+# NEED STATEMENT:-
+### There is a need of a  machine which can can carry some payload on a rope
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.instructables.com%2FRope-climbing-Robot-From-a-Broken-3D-Pen%2F&psig=AOvVaw0Bi-zhnlaDEjfwCrBXo4gZ&ust=1652890964558000&source=images&cd=vfe&ved=2ahUKEwjcxNDn-Ob3AhV-_jgGHcbsBFIQjRx6BAgAEAs)
+
 ## MECHANICAL/ELECTRICAL COMPONENTS
 ### 1.Pvc foam cutout
 ### 2.Pully
