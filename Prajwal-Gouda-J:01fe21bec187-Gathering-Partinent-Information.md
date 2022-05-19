@@ -11,6 +11,7 @@
 ### 4.Pesticide tank 
 ### 5.Common nozzle sprayer 
 ### 6.optical fiber cable
+### 7. wheels
 ## subsets:
 ### 1.Gatering all the information
 ### 2.Getting all the mechanical and electrical components
