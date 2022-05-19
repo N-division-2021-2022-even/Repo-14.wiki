@@ -3,7 +3,7 @@
 #  Rope Stepping Bot 
 ### URL : https://www.youtube.com/watch?v=5rLiA9q4Rog
 ## Need Statement : 
-### A simple pole climbing robot which become safer when the carrying load is higher.
+### A simple rope climbing robot which become safer when the carrying load is higher.
 
 ## Mechanical/Electrical Components :
 ### 1.Wires
