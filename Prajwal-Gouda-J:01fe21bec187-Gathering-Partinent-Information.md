@@ -1,3 +1,4 @@
+
 # Need Statement:
 ## There is need of spraying pesticides through air using rope stepping bot 
 
@@ -19,3 +20,4 @@
 ### 4.Assembling all parts
 ### 5.Attaching the electronic components
 ### 6.Final working model
+![github up2](https://user-images.githubusercontent.com/105188938/169710483-3f9a7c87-2d13-423d-9cc6-67264259bc16.jpeg)
