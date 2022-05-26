@@ -3,7 +3,7 @@
 
 https://www.youtube.com/watch?v=qc6uXpvkjoI\
 
-## Need Statement:  There is need of spidercam to film the scenes by air.
+## Need Statement:  There is need of spidercam to film the scenes through air.
 
 ## Principle of Working:
 ### The Spidercam operates with four motorized winches positioned at each corner at the base of the covered area, each of which controls a Kevlar cable connected to a gyro-stabilized camera-carrier, or dolly.
