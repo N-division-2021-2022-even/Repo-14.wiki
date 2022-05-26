@@ -1,4 +1,4 @@
-
+###  Bhargav Hegde
 # Rope Stepping Bot
 
 https://www.youtube.com/watch?v=qc6uXpvkjoI\
@@ -23,6 +23,9 @@ https://www.youtube.com/watch?v=qc6uXpvkjoI\
 ### 5.Attaching the electronic components
 ### 6.Final working model
 ![github up](https://user-images.githubusercontent.com/105189109/169733550-9f673933-3d1e-4db7-986e-2311d121aabf.jpeg)
+
+
+
 
  
 
