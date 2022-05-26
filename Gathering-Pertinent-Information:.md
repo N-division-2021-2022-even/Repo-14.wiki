@@ -51,6 +51,70 @@ https://www.youtube.com/watch?v=qc6uXpvkjoI\
 ![github up2](https://user-images.githubusercontent.com/105188938/169710483-3f9a7c87-2d13-423d-9cc6-67264259bc16.jpeg)
 
 
+
+# Keerthi Honakeri:01fe21bee100
+# ROPE STEPPING BOT
+
+URL:https://youtu.be/wf1PnkOjXMw
+
+# NEED STATEMENT:-
+### There is a need of a  machine which can can carry some payload on a rope
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.instructables.com%2FRope-climbing-Robot-From-a-Broken-3D-Pen%2F&psig=AOvVaw0Bi-zhnlaDEjfwCrBXo4gZ&ust=1652890964558000&source=images&cd=vfe&ved=2ahUKEwjcxNDn-Ob3AhV-_jgGHcbsBFIQjRx6BAgAEAs)
+
+## MECHANICAL/ELECTRICAL COMPONENTS
+### 1.Pvc foam cutout
+### 2.Pully
+### 3.Wires
+### 4.Double shaft dc motor 
+### 5.Shaft
+### 6.Switch
+### 7.White straw
+### 8.stoppers
+### 9.sand paper
+### 10.double sided tape 
+### 11.AA battery and holder
+### 12.rope
+### SUBSETS
+### 1.Gathering all information
+### 2.Getting all the mechanical and electrical components
+### 3.Arranging the components
+### 4.Assembling all parts
+### 5.Attaching the electronic components
+### 6.Final working model
+
+
+# Bhavana Pattanshetti:01fe21bee
+#  Rope Stepping Bot 
+### URL : https://www.youtube.com/watch?v=5rLiA9q4Rog
+## Need Statement : 
+### A simple rope climbing robot which become safer when the carrying load is higher.
+
+## Mechanical/Electrical Components :
+### 1.Wires
+### 2.Rope
+### 3.DC Motor
+### 4.Wheels
+### 5.Servo Motor
+### 6.Sensor
+### 7.Spring
+### 8.Stepper Shield
+### 9.Battery
+### 10.Servo Motor
+### 11.Switch
+### 12.Metal
+### 13.Insulation Tape
+
+## Subsets : 
+### 1.Gathering all information
+### 2.Getting all the mechanical and electrical components
+### 3.Arranging the components
+### 4.Assembling all parts
+### 5.Attaching the electronic components
+### 6.Final working model
+
+
+
+
  
 
  
